@@ -34,6 +34,7 @@ class D(models.Model):
 
 class E(models.Model):
     name = models.CharField(max_length=100)
+    c = models.ForeignKey(C, models.CASCADE, default=None)
 
     def __str__(self):
         return self.name
