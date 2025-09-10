@@ -22,3 +22,17 @@ class C(models.Model):
 
     def __str__(self):
         return self.name
+
+
+class D(models.Model):
+    name = models.CharField(max_length=100)
+
+    def __str__(self):
+        return self.name
+
+
+class E(models.Model):
+    name = models.CharField(max_length=100)
+
+    def __str__(self):
+        return self.name
